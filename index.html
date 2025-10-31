@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment #1 - JavaScript Alerts</title>
+    
+    <!-- CSS File Link -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Script in HEAD (Exercise 7a) -->
+    <script>
+        console.log("Script Placement: Inside HEAD tag");
+    </script>
+</head>
+<body>
+    <!-- Script at START of BODY (Exercise 7b) -->
+    <script>
+        console.log("Script Placement: At the start of BODY (before HTML)");
+    </script>
+
+    <div class="container">
+        <header>
+            <h1>Assignment #1</h1>
+            <p>Introduction to JavaScript Alerts</p>
+        </header>
+
+        <div class="content">
+            <!-- Introduction Section -->
+            <div class="intro">
+                <h2>📚 What is JavaScript?</h2>
+                <p><strong>JavaScript</strong> is a powerful programming language that makes websites interactive and dynamic. It runs in your web browser and can respond to user actions, modify content, and create engaging experiences.</p>
+                <p><strong>Alert boxes</strong> are simple dialog boxes that display messages to users. They're useful for showing notifications, warnings, or important information. The <code>alert()</code> function is one of the first tools beginner developers learn!</p>
+            </div>
+
+            <!-- Exercises Section -->
+            <div class="exercises">
+                <!-- Exercise 1 -->
+                <div class="exercise">
+                    <h3>
+                        <span class="exercise-number">1</span>
+                        Welcome Alert
+                    </h3>
+                    <button onclick="exercise1()">Click to See Greeting</button>
+                    <div class="code-note">
+                        <strong>Code:</strong> alert("Welcome to my website!");
+                    </div>
+                </div>
+
+                <!-- Exercise 2 -->
+                <div class="exercise">
+                    <h3>
+                        <span class="exercise-number">2</span>
+                        Password Error Alert
+                    </h3>
+                    <button onclick="exercise2()">Show Error Message</button>
+                    <div class="code-note">
+                        <strong>Code:</strong> alert("Error! Please enter a valid password.");
+                    </div>
+                </div>
+
+                <!-- Script INSIDE HTML Content (Exercise 7c) -->
+                <script>
+                    console.log("Script Placement: Inside HTML content (Exercise 7c)");
+                </script>
+
+                <!-- Exercise 3 -->
+                <div class="exercise">
+                    <h3>
+                        <span class="exercise-number">3</span>
+                        Multi-line Alert (with line break)
+                    </h3>
+                    <button onclick="exercise3()">Show Welcome Message</button>
+                    <div class="code-note">
+                        <strong>Code:</strong> alert("Welcome to JS Land...\nHappy Coding!");
+                    </div>
+                </div>
+
+                <!-- Exercise 4 -->
+                <div class="exercise">
+                    <h3>
+                        <span class="exercise-number">4</span>
+                        Sequential Alerts
+                    </h3>
+                    <button onclick="exercise4()">Show Messages in Sequence</button>
+                    <div class="code-note">
+                        <strong>Code:</strong> Two separate alert() calls showing messages one after another
+                    </div>
+                </div>
+
+                <!-- Exercise 5 -->
+                <div class="exercise">
+                    <h3>
+                        <span class="exercise-number">5</span>
+                        Browser Console Alert
+                    </h3>
+                    <button onclick="exercise5()">Generate Console Message</button>
+                    <div class="code-note">
+                        <strong>Note:</strong> This also uses console.log() to display message in browser's developer console. Press F12 to view!
+                    </div>
+                </div>
+
+                <!-- Exercise 6 & 7 -->
+                <div class="exercise">
+                    <h3>
+                        <span class="exercise-number">6 & 7</span>
+                        Script Placement Practice
+                    </h3>
+                    <p style="color: #555; line-height: 1.6;">
+                        This HTML document demonstrates different script placements:<br>
+                        <strong>a.</strong> Script in &lt;head&gt; section<br>
+                        <strong>b.</strong> Script in &lt;body&gt; (before HTML content)<br>
+                        <strong>c.</strong> Script in &lt;body&gt; (inside HTML content)<br>
+                        <strong>d.</strong> Script in &lt;body&gt; (after HTML content)<br><br>
+                        <em>💡 Best Practice: Place scripts at the end of &lt;body&gt; for better page load performance!</em>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Assignment #1 - JavaScript Alerts | Happy Coding! 💻</p>
+        </footer>
+    </div>
+
+    <!-- JavaScript File Link at END of BODY (Exercise 7d - Best Practice) -->
+    <script src="script.js"></script>
+</body>
+</html>
